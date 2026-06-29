@@ -1,16 +1,61 @@
-## Hi there 👋
+# Hi there 👋, I'm Siddharth Lambore
 
-<!--
-**sidz-bot/sidz-bot** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 🛡️ Aspiring Cybersecurity Professional
 
-Here are some ideas to get you started:
+I'm currently building my cybersecurity skills by creating practical projects from scratch using Python, Linux, networking, and security tools.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+My goal is to become a skilled Security Analyst / SOC Analyst by mastering both offensive and defensive cybersecurity concepts.
+
+---
+
+## 🚀 Currently Learning
+
+- Python for Cybersecurity
+- Linux
+- Computer Networking
+- Ethical Hacking
+- Digital Forensics
+- Malware Analysis
+- SIEM
+- Threat Hunting
+- Active Directory
+
+---
+
+## 🛠️ Tech Stack
+
+- Python
+- Linux
+- Git & GitHub
+- VS Code
+- Scapy
+- Socket Programming
+
+---
+
+## 📂 Featured Projects
+
+- 🔍 01-Port-Scanner
+- 🌐 02-Network-Scanner
+
+More projects coming soon...
+
+---
+
+## 🎯 2026 Goals
+
+- Build 12+ cybersecurity projects
+- Earn cybersecurity certifications
+- Learn SIEM and Threat Hunting
+- Contribute to open-source projects
+- Secure an internship in cybersecurity
+
+---
+
+## 📫 Connect with Me
+
+- GitHub: https://github.com/sidz-bot
+
+---
+
+⭐ Thanks for visiting my profile!
