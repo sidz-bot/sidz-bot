@@ -15,3 +15,7 @@ Describe what you need a PC for and get a compatible parts list. AI can interpre
 - PC building and helping people understand their hardware
 - Aviation and the road to the cockpit
 - Software that makes technical choices easier
+
+## Connect
+
+[LinkedIn](https://www.linkedin.com/in/siddharth-lambore)
