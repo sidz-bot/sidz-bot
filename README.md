@@ -1,61 +1,17 @@
-# Hi there 👋, I'm Siddharth Lambore
+# Siddharth Lambore
 
-## 🛡️ Aspiring Cybersecurity Professional
+I study computer science, I'm working towards becoming a pilot, and I like knowing what's inside a PC and why.
 
-I'm currently building my cybersecurity skills by creating practical projects from scratch using Python, Linux, networking, and security tools.
+## Featured project
 
-My goal is to become a skilled Security Analyst / SOC Analyst by mastering both offensive and defensive cybersecurity concepts.
+**[RigWise: AI PC Builder](https://github.com/sidz-bot/rigwise-ai-pc-builder)**
 
----
+Describe what you need a PC for and get a compatible parts list. AI can interpret the description, while plain code picks the parts and checks that they fit. It supports part swaps and reads prices from Indian PC stores.
 
-## 🚀 Currently Learning
+**Built with:** JavaScript, Node.js, HTML, CSS
 
-- Python for Cybersecurity
-- Linux
-- Computer Networking
-- Ethical Hacking
-- Digital Forensics
-- Malware Analysis
-- SIEM
-- Threat Hunting
-- Active Directory
+## Interests
 
----
-
-## 🛠️ Tech Stack
-
-- Python
-- Linux
-- Git & GitHub
-- VS Code
-- Scapy
-- Socket Programming
-
----
-
-## 📂 Featured Projects
-
-- 🔍 01-Port-Scanner
-- 🌐 02-Network-Scanner
-
-More projects coming soon...
-
----
-
-## 🎯 2026 Goals
-
-- Build 12+ cybersecurity projects
-- Earn cybersecurity certifications
-- Learn SIEM and Threat Hunting
-- Contribute to open-source projects
-- Secure an internship in cybersecurity
-
----
-
-## 📫 Connect with Me
-
-- GitHub: https://github.com/sidz-bot
-
----
-
-⭐ Thanks for visiting my profile!
+- PC building and helping people understand their hardware
+- Aviation and the road to the cockpit
+- Software that makes technical choices easier
